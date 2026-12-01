@@ -1291,9 +1291,9 @@ controller.player2.onButtonEvent(ControllerButton.Right, ControllerButtonEvent.R
 })
 
 controller.player1.onButtonEvent(ControllerButton.A, ControllerButtonEvent.Pressed, function () {
-    
-    timer.throttle("action", 500, function() {
-    
+   let throttle 
+    timer,throttle = ("action", 500, function() {
+     
     if (lookRight1 == true) {
         animation.runImageAnimation(player1, punchRight1, 200, false)
         pause(200)
@@ -1309,10 +1309,10 @@ controller.player1.onButtonEvent(ControllerButton.A, ControllerButtonEvent.Press
         }
     }})
     })
-    
+ let timer = ( true )    
 
 controller.player2.onButtonEvent(ControllerButton.A, ControllerButtonEvent.Pressed, function () {
-    timer.throttle("action", 500, function () {
+  let throttle,  timerthrottle=("action", 500, function () {
     
     
     if (lookRight2 == true) { 
@@ -1355,4 +1355,14 @@ controller.player2.onButtonEvent(ControllerButton.Up, ControllerButtonEvent.Pres
         pause(200)
         player2.vy = 0
     }
+
 })
+info.player1.onScore(0, function () {
+    pause(200)
+    game.gameOver(true) // 'false' means the player loses (shows the LOSE screen)
+    game.setGameOverMessage(true, "PLAYER 2 WINS!")
+})
+info.player2.onScore(0, function () {
+    pause(200)
+    game.gameOver(true) // 'false' means the player loses (shows the LOSE screen)
+    game.setGameOverMessage(true, "PLAYER 1 WINS!") } )

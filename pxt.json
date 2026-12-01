@@ -2,11 +2,7 @@
     "name": "Fighter Game",
     "description": "",
     "dependencies": {
-        "device": "*",
-        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.1.0",
-        "multiplayer": "*",
-        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
-        "Timers": "github:microsoft/arcade-timers#v1.1.0"
+        "device": "*"
     },
     "files": [
         "main.ts",
@@ -19,7 +15,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.1.27",
+        "target": "4.1.32",
         "targetId": "arcade"
     },
     "supportedTargets": [
